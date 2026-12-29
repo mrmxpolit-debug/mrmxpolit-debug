@@ -2,6 +2,8 @@
   <img src="./banner.png" width="100%" alt="Mr.M — Cybersecurity, Digital Forensics and AI">
 </p>
 
+<p align="center"><a href="https://mrmxpolit-debug.github.io/"><strong>Visit my portfolio ↗</strong></a> &nbsp; · &nbsp; Project galleries and case studies</p>
+
 **Open to cybersecurity internships** · Security operations (SOC), incident response and digital forensics · India
 
 I’m **Mr.M**. I build tools that help investigators trace an alert back to the event that triggered it. I also build software for CTF practice and explore how people can control what an AI assistant remembers.
