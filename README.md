@@ -2,43 +2,42 @@
   <img src="./banner.png" width="100%" alt="Mr.M — Cybersecurity, Digital Forensics and AI">
 </p>
 
-<p align="center">
-  <a href="#featured-projects">Featured projects</a> &nbsp; · &nbsp;
-  <a href="#current-focus">Current focus</a> &nbsp; · &nbsp;
-  <a href="https://github.com/mrmxpolit-debug?tab=repositories">All repositories ↗</a>
-</p>
+**Open to cybersecurity internships** · Security operations (SOC), incident response and digital forensics · India
 
-# Hi, I’m Mr.M
-
-I build tools for **digital forensics and incident response**. When I review an alert, I start with one question. *Can I trace this finding back to the event that triggered it?*
-
-That question drives my work with Windows logs. I also compete in capture-the-flag (CTF) challenges and build AI prototypes that let people see what an assistant remembers and control what it can do.
+I’m **Mr.M**. I build tools that help investigators trace an alert back to the event that triggered it. I also build software for CTF practice and explore how people can control what an AI assistant remembers.
 
 ## Featured projects
 
-### [Windows Log Investigation & Digital Forensics Platform ↗](https://github.com/mrmxpolit-debug/windows-log-investigation)
+### [Windows Log Investigation](https://github.com/mrmxpolit-debug/windows-log-investigation)
 
-I built a Python pipeline that turns raw Windows event logs into consistent records investigators can compare. It preserves the source file’s hash and links each record to its origin, so someone reviewing a detection can check the underlying evidence.
+Five failed sign-ins. One successful logon. What happened next? I built a dashboard that connects Windows event records to detection rules, a timeline and MITRE ATT&CK techniques.
 
-**Investigation workflow**
+In a synthetic case, I replayed all **12 events** through XML and JSONL and checked that the records and result counts matched. I also documented a rule that labels failed logons as successes, so reviewers know when to check the source record.
 
-`EVTX intake` → `Normalization` → `Schema validation` → `Rule matching`
+[Walk through the case](https://github.com/mrmxpolit-debug/windows-log-investigation#walk-through-the-case) · [View the dashboard](https://github.com/mrmxpolit-debug/windows-log-investigation/blob/main/docs/images/dashboard.png) · [Run the checks](https://github.com/mrmxpolit-debug/windows-log-investigation#verify-the-results)
 
-| Project | What I built | Core tools |
-| :--- | :--- | :--- |
-| [**CTF Master**](https://github.com/mrmxpolit-debug/CTF-Master) | A browser extension and local dashboard for tracking challenges and working with forensic tools during competitions. | JavaScript, Node.js |
-| [**SĀRATHI**](https://github.com/mrmxpolit-debug/PROJECT-SARATHI) | An AI companion prototype where users can inspect session memory, manage microphone access and preview approvals for simulated actions. | TypeScript, React, Vite, Express |
+### [CTF Master](https://github.com/mrmxpolit-debug/CTF-Master)
 
-## Current focus
+I built a local dashboard and browser extension for capture-the-flag practice. The dashboard tracks challenge progress and time, then turns notes into Markdown or PDF reports. A preview lets users redact flag fields before sharing.
 
-- **Event correlation** — Reconstructing a sequence of activity from related Windows events while keeping each step traceable.
-- **Detection quality** — Testing rules against routine activity to find out why they raise false alarms.
-- **AI permissions** — Exploring how users can review a proposed action and stop it before it runs.
+[See the practice walkthrough](https://github.com/mrmxpolit-debug/CTF-Master#practice-walkthrough) · [Review 96 passing checks for storage, timers and reports](https://github.com/mrmxpolit-debug/CTF-Master#reproduce-the-checks)
+
+### [PROJECT SĀRATHI](https://github.com/mrmxpolit-debug/PROJECT-SARATHI)
+
+I built a web prototype for an AI assistant with inspectable session memory and revocable permissions. Its 15 server tests cover cases such as rejecting an export after the user changes the approved content or cancels the request. Operator actions are simulated.
+
+[Explore the permission controls](https://github.com/mrmxpolit-debug/PROJECT-SARATHI#explore-the-controls) · [Read the engineering notes](https://github.com/mrmxpolit-debug/PROJECT-SARATHI#engineering-notes)
+
+## Technical skills
+
+- **Investigation** · Windows event analysis, detection rules, event correlation, MITRE ATT&CK
+- **Development** · TypeScript, JavaScript, Python, React, Node.js, Express
+- **Testing** · Synthetic datasets, schema validation, API regression tests
 
 ---
 
 <p align="center">
-  <img src="./logo.png" width="76" alt="Mr.M shield logo"><br>
-  <strong>Open to cybersecurity internships and open-source collaboration</strong><br>
-  <a href="https://github.com/mrmxpolit-debug">@mrmxpolit-debug</a> &nbsp; · &nbsp; India
+  <img src="./logo.png" width="54" alt="Mr.M shield"><br>
+  <strong>Interested in my work?</strong> My public email is on this profile.<br>
+  <a href="https://github.com/mrmxpolit-debug?tab=repositories">Browse all repositories</a>
 </p>
