@@ -2,7 +2,11 @@
   <img src="./banner.png" width="100%" alt="Mr.M — Cybersecurity, Digital Forensics and AI">
 </p>
 
-<p align="center"><a href="https://mrmxpolit-debug.github.io/"><strong>Visit my portfolio ↗</strong></a> &nbsp; · &nbsp; Project galleries and case studies</p>
+<p align="center">
+  <a href="https://mrmxpolit-debug.github.io/?download=resume"><img src="./resume.svg" alt="Download Resume" width="180" height="42"></a>
+  <a href="https://www.linkedin.com/in/mukul-sharma-804148326"><img src="./linkedin.svg" alt="LinkedIn" width="120" height="42"></a>
+  <a href="https://mrmxpolit-debug.github.io/"><img src="./portfolio.svg" alt="Portfolio" width="125" height="42"></a>
+</p>
 
 **Open to cybersecurity internships** · Security operations (SOC), incident response and digital forensics · India
 
@@ -40,6 +44,6 @@ I built a web prototype for an AI assistant with inspectable session memory and 
 
 <p align="center">
   <img src="./logo.png" width="54" alt="Mr.M shield"><br>
-  <strong>Interested in my work?</strong> My public email is on this profile.<br>
+  <strong>Interested in my work?</strong> <a href="mailto:mukul.crm22@gmail.com">mukul.crm22@gmail.com</a><br>
   <a href="https://github.com/mrmxpolit-debug?tab=repositories">Browse all repositories</a>
 </p>
